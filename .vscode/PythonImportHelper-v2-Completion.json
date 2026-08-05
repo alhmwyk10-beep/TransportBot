@@ -1,0 +1,457 @@
+[
+    {
+        "label": "arabic_reshaper",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "arabic_reshaper",
+        "description": "arabic_reshaper",
+        "detail": "arabic_reshaper",
+        "documentation": {}
+    },
+    {
+        "label": "get_display",
+        "importPath": "bidi.algorithm",
+        "description": "bidi.algorithm",
+        "isExtraImport": true,
+        "detail": "bidi.algorithm",
+        "documentation": {}
+    },
+    {
+        "label": "SimpleDocTemplate",
+        "importPath": "reportlab.platypus",
+        "description": "reportlab.platypus",
+        "isExtraImport": true,
+        "detail": "reportlab.platypus",
+        "documentation": {}
+    },
+    {
+        "label": "Paragraph",
+        "importPath": "reportlab.platypus",
+        "description": "reportlab.platypus",
+        "isExtraImport": true,
+        "detail": "reportlab.platypus",
+        "documentation": {}
+    },
+    {
+        "label": "Spacer",
+        "importPath": "reportlab.platypus",
+        "description": "reportlab.platypus",
+        "isExtraImport": true,
+        "detail": "reportlab.platypus",
+        "documentation": {}
+    },
+    {
+        "label": "A4",
+        "importPath": "reportlab.lib.pagesizes",
+        "description": "reportlab.lib.pagesizes",
+        "isExtraImport": true,
+        "detail": "reportlab.lib.pagesizes",
+        "documentation": {}
+    },
+    {
+        "label": "ParagraphStyle",
+        "importPath": "reportlab.lib.styles",
+        "description": "reportlab.lib.styles",
+        "isExtraImport": true,
+        "detail": "reportlab.lib.styles",
+        "documentation": {}
+    },
+    {
+        "label": "pdfmetrics",
+        "importPath": "reportlab.pdfbase",
+        "description": "reportlab.pdfbase",
+        "isExtraImport": true,
+        "detail": "reportlab.pdfbase",
+        "documentation": {}
+    },
+    {
+        "label": "TTFont",
+        "importPath": "reportlab.pdfbase.ttfonts",
+        "description": "reportlab.pdfbase.ttfonts",
+        "isExtraImport": true,
+        "detail": "reportlab.pdfbase.ttfonts",
+        "documentation": {}
+    },
+    {
+        "label": "Update",
+        "importPath": "telegram",
+        "description": "telegram",
+        "isExtraImport": true,
+        "detail": "telegram",
+        "documentation": {}
+    },
+    {
+        "label": "ReplyKeyboardMarkup",
+        "importPath": "telegram",
+        "description": "telegram",
+        "isExtraImport": true,
+        "detail": "telegram",
+        "documentation": {}
+    },
+    {
+        "label": "Update",
+        "importPath": "telegram",
+        "description": "telegram",
+        "isExtraImport": true,
+        "detail": "telegram",
+        "documentation": {}
+    },
+    {
+        "label": "ReplyKeyboardMarkup",
+        "importPath": "telegram",
+        "description": "telegram",
+        "isExtraImport": true,
+        "detail": "telegram",
+        "documentation": {}
+    },
+    {
+        "label": "Application",
+        "importPath": "telegram.ext",
+        "description": "telegram.ext",
+        "isExtraImport": true,
+        "detail": "telegram.ext",
+        "documentation": {}
+    },
+    {
+        "label": "CommandHandler",
+        "importPath": "telegram.ext",
+        "description": "telegram.ext",
+        "isExtraImport": true,
+        "detail": "telegram.ext",
+        "documentation": {}
+    },
+    {
+        "label": "MessageHandler",
+        "importPath": "telegram.ext",
+        "description": "telegram.ext",
+        "isExtraImport": true,
+        "detail": "telegram.ext",
+        "documentation": {}
+    },
+    {
+        "label": "filters",
+        "importPath": "telegram.ext",
+        "description": "telegram.ext",
+        "isExtraImport": true,
+        "detail": "telegram.ext",
+        "documentation": {}
+    },
+    {
+        "label": "ContextTypes",
+        "importPath": "telegram.ext",
+        "description": "telegram.ext",
+        "isExtraImport": true,
+        "detail": "telegram.ext",
+        "documentation": {}
+    },
+    {
+        "label": "Application",
+        "importPath": "telegram.ext",
+        "description": "telegram.ext",
+        "isExtraImport": true,
+        "detail": "telegram.ext",
+        "documentation": {}
+    },
+    {
+        "label": "CommandHandler",
+        "importPath": "telegram.ext",
+        "description": "telegram.ext",
+        "isExtraImport": true,
+        "detail": "telegram.ext",
+        "documentation": {}
+    },
+    {
+        "label": "MessageHandler",
+        "importPath": "telegram.ext",
+        "description": "telegram.ext",
+        "isExtraImport": true,
+        "detail": "telegram.ext",
+        "documentation": {}
+    },
+    {
+        "label": "filters",
+        "importPath": "telegram.ext",
+        "description": "telegram.ext",
+        "isExtraImport": true,
+        "detail": "telegram.ext",
+        "documentation": {}
+    },
+    {
+        "label": "ContextTypes",
+        "importPath": "telegram.ext",
+        "description": "telegram.ext",
+        "isExtraImport": true,
+        "detail": "telegram.ext",
+        "documentation": {}
+    },
+    {
+        "label": "database",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "database",
+        "description": "database",
+        "detail": "database",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "datetime",
+        "description": "datetime",
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "sqlite3",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sqlite3",
+        "description": "sqlite3",
+        "detail": "sqlite3",
+        "documentation": {}
+    },
+    {
+        "label": "create_driver_pdf",
+        "kind": 2,
+        "importPath": "bot",
+        "description": "bot",
+        "peekOfCode": "def create_driver_pdf(data):\n    from reportlab.platypus import (\n        SimpleDocTemplate,\n        Paragraph,\n        Spacer,\n        Table,\n        TableStyle\n    )\n    from reportlab.lib import colors\n    from reportlab.lib.styles import getSampleStyleSheet",
+        "detail": "bot",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "bot",
+        "description": "bot",
+        "peekOfCode": "def main():\n    database.create_tables()\n    app = Application.builder().token(TOKEN).build()\n    app.add_handler(\n        CommandHandler(\n            \"start\",\n            start\n        )\n    )\n    app.add_handler(",
+        "detail": "bot",
+        "documentation": {}
+    },
+    {
+        "label": "TOKEN",
+        "kind": 5,
+        "importPath": "bot",
+        "description": "bot",
+        "peekOfCode": "TOKEN = \"8706619260:AAFgCHnakiy0p6A31BOUPFDclMbCNIRskX8\"\ndriver_menu = [\n    [\"➕ إضافة نقلة\"],\n    [\"➕ إضافة مصروف\"],\n    [\"📋 عرض النقلات\"],\n    [\"💰 المحاسبة\"],\n    [\"📊 حسابي\"],\n    [\"👤 بياناتي\"]\n]\nadmin_menu = [",
+        "detail": "bot",
+        "documentation": {}
+    },
+    {
+        "label": "driver_menu",
+        "kind": 5,
+        "importPath": "bot",
+        "description": "bot",
+        "peekOfCode": "driver_menu = [\n    [\"➕ إضافة نقلة\"],\n    [\"➕ إضافة مصروف\"],\n    [\"📋 عرض النقلات\"],\n    [\"💰 المحاسبة\"],\n    [\"📊 حسابي\"],\n    [\"👤 بياناتي\"]\n]\nadmin_menu = [\n    [\"👥 إضافة سائق\"],",
+        "detail": "bot",
+        "documentation": {}
+    },
+    {
+        "label": "admin_menu",
+        "kind": 5,
+        "importPath": "bot",
+        "description": "bot",
+        "peekOfCode": "admin_menu = [\n    [\"👥 إضافة سائق\"],\n    [\"👥 قائمة السائقين\"],\n    [\"✏️ تعديل سائق\"],\n    [\"🗑️ حذف سائق\"],\n    [\"🚛 جميع النقلات\"],\n    [\"💰 محاسبة السائقين\"],\n    [\"📄 كشف حساب PDF\"],\n    [\"👤 بياناتي\"]\n]",
+        "detail": "bot",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "bot_old",
+        "description": "bot_old",
+        "peekOfCode": "def main():\n    database.create_tables()\n    app = Application.builder().token(TOKEN).build()\n    app.add_handler(\n        CommandHandler(\"start\", start)\n    )\n    app.add_handler(\n        MessageHandler(\n            filters.TEXT & ~filters.COMMAND,\n            handle_message",
+        "detail": "bot_old",
+        "documentation": {}
+    },
+    {
+        "label": "TOKEN",
+        "kind": 5,
+        "importPath": "bot_old",
+        "description": "bot_old",
+        "peekOfCode": "TOKEN = \"8706619260:AAFgCHnakiy0p6A31BOUPFDclMbCNIRskX8\"\nmenu = [\n    [\"➕ إضافة نقلة جديدة\"],\n    [\"📋 عرض النقلات\"],\n    [\"💰 المحاسبة\"]\n]\nasync def start(update: Update, context: ContextTypes.DEFAULT_TYPE):\n    await update.message.reply_text(\n        \"🚛 نظام إدارة النقل\\n\\n\"\n        \"أدخل اسم السائق:\"",
+        "detail": "bot_old",
+        "documentation": {}
+    },
+    {
+        "label": "menu",
+        "kind": 5,
+        "importPath": "bot_old",
+        "description": "bot_old",
+        "peekOfCode": "menu = [\n    [\"➕ إضافة نقلة جديدة\"],\n    [\"📋 عرض النقلات\"],\n    [\"💰 المحاسبة\"]\n]\nasync def start(update: Update, context: ContextTypes.DEFAULT_TYPE):\n    await update.message.reply_text(\n        \"🚛 نظام إدارة النقل\\n\\n\"\n        \"أدخل اسم السائق:\"\n    )",
+        "detail": "bot_old",
+        "documentation": {}
+    },
+    {
+        "label": "connect",
+        "kind": 2,
+        "importPath": "database",
+        "description": "database",
+        "peekOfCode": "def connect():\n    return sqlite3.connect(DATABASE)\n# =========================\n# إنشاء الجداول\n# =========================\ndef create_tables():\n    conn = connect()\n    cursor = conn.cursor()\n    cursor.execute(\"\"\"\n    CREATE TABLE IF NOT EXISTS users (",
+        "detail": "database",
+        "documentation": {}
+    },
+    {
+        "label": "create_tables",
+        "kind": 2,
+        "importPath": "database",
+        "description": "database",
+        "peekOfCode": "def create_tables():\n    conn = connect()\n    cursor = conn.cursor()\n    cursor.execute(\"\"\"\n    CREATE TABLE IF NOT EXISTS users (\n        id INTEGER PRIMARY KEY AUTOINCREMENT,\n        name TEXT NOT NULL,\n        pin TEXT UNIQUE NOT NULL,\n        role TEXT NOT NULL\n    )",
+        "detail": "database",
+        "documentation": {}
+    },
+    {
+        "label": "get_user_by_pin",
+        "kind": 2,
+        "importPath": "database",
+        "description": "database",
+        "peekOfCode": "def get_user_by_pin(pin):\n    conn = connect()\n    cursor = conn.cursor()\n    cursor.execute(\"\"\"\n    SELECT id,name,role\n    FROM users\n    WHERE pin=?\n    \"\"\",(pin,))\n    user = cursor.fetchone()\n    conn.close()",
+        "detail": "database",
+        "documentation": {}
+    },
+    {
+        "label": "add_user",
+        "kind": 2,
+        "importPath": "database",
+        "description": "database",
+        "peekOfCode": "def add_user(name,pin,role):\n    conn = connect()\n    cursor = conn.cursor()\n    cursor.execute(\"\"\"\n    INSERT INTO users\n    (name,pin,role)\n    VALUES (?,?,?)\n    \"\"\",\n    (\n        name,",
+        "detail": "database",
+        "documentation": {}
+    },
+    {
+        "label": "add_driver",
+        "kind": 2,
+        "importPath": "database",
+        "description": "database",
+        "peekOfCode": "def add_driver(name,phone,pin):\n    conn = connect()\n    cursor = conn.cursor()\n    cursor.execute(\"\"\"\n    INSERT INTO drivers\n    (name,phone,pin)\n    VALUES (?,?,?)\n    \"\"\",\n    (\n        name,",
+        "detail": "database",
+        "documentation": {}
+    },
+    {
+        "label": "get_driver_by_pin",
+        "kind": 2,
+        "importPath": "database",
+        "description": "database",
+        "peekOfCode": "def get_driver_by_pin(pin):\n    conn = connect()\n    cursor = conn.cursor()\n    cursor.execute(\"\"\"\n    SELECT id,name\n    FROM drivers\n    WHERE pin=?\n    \"\"\",\n    (pin,))\n    driver = cursor.fetchone()",
+        "detail": "database",
+        "documentation": {}
+    },
+    {
+        "label": "get_all_drivers",
+        "kind": 2,
+        "importPath": "database",
+        "description": "database",
+        "peekOfCode": "def get_all_drivers():\n    conn = connect()\n    cursor = conn.cursor()\n    cursor.execute(\"\"\"\n    SELECT id,name,phone,pin\n    FROM drivers\n    ORDER BY id DESC\n    \"\"\")\n    drivers = cursor.fetchall()\n    conn.close()",
+        "detail": "database",
+        "documentation": {}
+    },
+    {
+        "label": "add_trip",
+        "kind": 2,
+        "importPath": "database",
+        "description": "database",
+        "peekOfCode": "def add_trip(\n    driver_id,\n    truck_id,\n    trip_number,\n    trip_date,\n    loading_location,\n    unloading_location,\n    cargo_price,\n    advance\n):",
+        "detail": "database",
+        "documentation": {}
+    },
+    {
+        "label": "get_driver_trips",
+        "kind": 2,
+        "importPath": "database",
+        "description": "database",
+        "peekOfCode": "def get_driver_trips(driver_id):\n    conn = connect()\n    cursor = conn.cursor()\n    cursor.execute(\"\"\"\n    SELECT id,trip_number\n    FROM trips\n    WHERE driver_id=?\n    ORDER BY id DESC\n    \"\"\",\n    (driver_id,))",
+        "detail": "database",
+        "documentation": {}
+    },
+    {
+        "label": "get_trip_details",
+        "kind": 2,
+        "importPath": "database",
+        "description": "database",
+        "peekOfCode": "def get_trip_details(trip_id):\n    conn = connect()\n    cursor = conn.cursor()\n    cursor.execute(\"\"\"\n    SELECT\n    trip_number,\n    trip_date,\n    loading_location,\n    unloading_location,\n    cargo_price,",
+        "detail": "database",
+        "documentation": {}
+    },
+    {
+        "label": "add_expense",
+        "kind": 2,
+        "importPath": "database",
+        "description": "database",
+        "peekOfCode": "def add_expense(\n    trip_id,\n    expense_type,\n    amount,\n    reason,\n    driver_paid\n):\n    conn = connect()\n    cursor = conn.cursor()\n    cursor.execute(\"\"\"",
+        "detail": "database",
+        "documentation": {}
+    },
+    {
+        "label": "get_trip_accounting",
+        "kind": 2,
+        "importPath": "database",
+        "description": "database",
+        "peekOfCode": "def get_trip_accounting(trip_id):\n    conn = connect()\n    cursor = conn.cursor()\n    cursor.execute(\"\"\"\n    SELECT cargo_price,advance\n    FROM trips\n    WHERE id=?\n    \"\"\",\n    (trip_id,))\n    trip = cursor.fetchone()",
+        "detail": "database",
+        "documentation": {}
+    },
+    {
+        "label": "get_driver_accounting",
+        "kind": 2,
+        "importPath": "database",
+        "description": "database",
+        "peekOfCode": "def get_driver_accounting(driver_id):\n    conn = connect()\n    cursor = conn.cursor()\n    cursor.execute(\"\"\"\n    SELECT\n    SUM(cargo_price),\n    SUM(advance)\n    FROM trips\n    WHERE driver_id=?\n    \"\"\",",
+        "detail": "database",
+        "documentation": {}
+    },
+    {
+        "label": "get_driver",
+        "kind": 2,
+        "importPath": "database",
+        "description": "database",
+        "peekOfCode": "def get_driver(driver_id):\n    conn = connect()\n    cursor = conn.cursor()\n    cursor.execute(\"\"\"\n    SELECT id,name,phone,pin\n    FROM drivers\n    WHERE id=?\n    \"\"\",\n    (driver_id,))\n    driver = cursor.fetchone()",
+        "detail": "database",
+        "documentation": {}
+    },
+    {
+        "label": "update_driver",
+        "kind": 2,
+        "importPath": "database",
+        "description": "database",
+        "peekOfCode": "def update_driver(driver_id, name, phone, pin):\n    conn = connect()\n    cursor = conn.cursor()\n    cursor.execute(\"\"\"\n    UPDATE drivers\n    SET\n        name=?,\n        phone=?,\n        pin=?\n    WHERE id=?",
+        "detail": "database",
+        "documentation": {}
+    },
+    {
+        "label": "delete_driver",
+        "kind": 2,
+        "importPath": "database",
+        "description": "database",
+        "peekOfCode": "def delete_driver(driver_id):\n    conn = connect()\n    cursor = conn.cursor()\n    # حذف مصاريف النقلات أولاً\n    cursor.execute(\"\"\"\n    DELETE FROM expenses\n    WHERE trip_id IN (\n        SELECT id\n        FROM trips\n        WHERE driver_id=?",
+        "detail": "database",
+        "documentation": {}
+    },
+    {
+        "label": "get_driver_trips_details",
+        "kind": 2,
+        "importPath": "database",
+        "description": "database",
+        "peekOfCode": "def get_driver_trips_details(driver_id):\n    conn = connect()\n    cursor = conn.cursor()\n    cursor.execute(\"\"\"\n    SELECT\n    trip_number,\n    trip_date,\n    loading_location,\n    unloading_location,\n    cargo_price,",
+        "detail": "database",
+        "documentation": {}
+    },
+    {
+        "label": "get_driver_full_report",
+        "kind": 2,
+        "importPath": "database",
+        "description": "database",
+        "peekOfCode": "def get_driver_full_report(driver_id):\n    conn = connect()\n    cursor = conn.cursor()\n    cursor.execute(\"\"\"\n    SELECT name,phone\n    FROM drivers\n    WHERE id=?\n    \"\"\",\n    (driver_id,))\n    driver = cursor.fetchone()",
+        "detail": "database",
+        "documentation": {}
+    },
+    {
+        "label": "DATABASE",
+        "kind": 5,
+        "importPath": "database",
+        "description": "database",
+        "peekOfCode": "DATABASE = \"transport.db\"\ndef connect():\n    return sqlite3.connect(DATABASE)\n# =========================\n# إنشاء الجداول\n# =========================\ndef create_tables():\n    conn = connect()\n    cursor = conn.cursor()\n    cursor.execute(\"\"\"",
+        "detail": "database",
+        "documentation": {}
+    }
+]
